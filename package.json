@@ -1,17 +1,20 @@
 {
   "name": "calls",
-  "module": "index.ts",
-  "type": "module",
-  "private": true,
-  "devDependencies": {
-    "@types/better-sqlite3": "^7.6.13",
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
+  "version": "1.0.0",
+  "description": "Crypto prediction game for Telegram groups",
+  "scripts": {
+    "start": "bun run src/bot.ts",
+    "dev": "bun --watch run src/bot.ts"
   },
   "dependencies": {
-    "better-sqlite3": "^12.6.2",
-    "grammy": "^1.40.0"
+    "grammy": "^1.35.0"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Don-GBot/Calls"
   }
 }

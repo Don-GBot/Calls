@@ -1,3 +1,4 @@
+import "./env";
 import { Bot, InlineKeyboard, Context } from "grammy";
 import { startRound, registerPick, resolveRoundById, RoundInfo } from "./game";
 import { formatPrice } from "./prices";
